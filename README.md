@@ -16,6 +16,8 @@ Exercise: edit the file again, compare `git diff`, stage it, review `git diff --
 
 For GitHub practice, create a branch in a repository you control, make a small change and open a pull request. Review the diff before merging.
 
+Continue with [Branches and pull requests](docs/branching-and-pull-requests.md). See [CONTRIBUTING.md](CONTRIBUTING.md) to help improve this project.
+
 ## Earlier notes
 
 The original notes below are preserved for reference.
